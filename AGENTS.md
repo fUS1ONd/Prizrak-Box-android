@@ -123,7 +123,7 @@ replace github.com/metacubex/mihomo => github.com/fUS1ONd/moshen <тег>
 качать» принимает чистая функция `decideUpdate` в `UpdateDecision.kt` по
 `output-metadata.json` из ассетов релиза (код версии, applicationId, имя файла под
 ABI устройства, фолбэк — универсальная сборка). Термины — в разделе «Обновление
-приложения» `CONTEXT.md`, обоснование — в `docs/adr/0002-kanaly-obnovleniy.md`.
+приложения» `GLOSSARY.md`, обоснование — в `docs/adr/0002-kanaly-obnovleniy.md`.
 
 Что это значит для правок релизных workflow:
 
@@ -195,7 +195,7 @@ base64 -w0 release.keystore   # значение для секрета KEYSTORE_
 
 ### Domain docs
 
-Single-context: `CONTEXT.md` и `docs/adr/` в корне репозитория. См. `docs/agents/domain.md`.
+Single-context: `GLOSSARY.md` и `docs/adr/` в корне репозитория. См. `docs/agents/domain.md`.
 
 ## История
 

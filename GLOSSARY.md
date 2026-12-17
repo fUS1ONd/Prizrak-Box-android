@@ -1,8 +1,8 @@
-# CONTEXT.md — словарь домена (Prizrak-Box, Android-клиент)
+# GLOSSARY.md — словарь домена (Prizrak-Box, Android-клиент)
 
 Глоссарий терминов проекта. Только язык — без деталей реализации.
 Термины механики ядра (залп проб, гейт готовности, поколение форс-чека,
-sticky fallback) — в CONTEXT.md репозитория ядра (fUS1ONd/moshen).
+sticky fallback) — в GLOSSARY.md репозитория ядра (fUS1ONd/moshen).
 
 ## Быстрое переключение (fast-switch)
 
